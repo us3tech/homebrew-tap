@@ -1,6 +1,6 @@
 cask "pmpwrk" do
-  version "0.1.0-beta.1"
-  sha256 "e1ea078ea8bb63bbdee2e3def87e630428cbdd6dcc56312853375d3a80a514b7"
+  version "0.1.0-beta.2"
+  sha256 "544394e3756380df4a2e4590f3900c20bc482c2f596f06427254f6835313b719"
 
   url "https://github.com/us3tech/us3/releases/download/v#{version}/pmpwrk-#{version}-macos-arm64.dmg"
   name "pmpwrk"

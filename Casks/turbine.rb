@@ -1,6 +1,6 @@
 cask "turbine" do
-  version "0.1.0-beta.1"
-  sha256 "dd911fab6d720704e280225823bd64fff4bed5746910a82ebc56cded7ec54210"
+  version "0.1.0-beta.2"
+  sha256 "7d2b157d5df0f156f92205c3e6a3c6d0f241f1270b66f13f1c1497d01bd5a9ed"
 
   url "https://github.com/us3tech/us3/releases/download/v#{version}/turbine-#{version}-macos-arm64.dmg"
   name "turbine"
